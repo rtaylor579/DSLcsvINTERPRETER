@@ -1,0 +1,11 @@
+PlayerID,GoalID,Metric,TargetValue,StartDate,EndDate,Notes,Owner
+807813,G001,SwStr%,12.5,2025-08-01,2025-09-30,Increase swing-and-miss rate on changeup,Coach Martinez
+807813,G002,Zone%,48.0,2025-08-01,2025-09-30,Improve zone rate with fastball command,Coach Martinez
+821051,G003,Swing%,45.0,2025-08-01,2025-10-31,Get batters to chase more outside zone,Coach Rodriguez
+821051,G004,Zone%,50.0,2025-08-01,2025-10-31,Improve overall strike zone percentage,Coach Rodriguez
+830421,G005,SwStr%,11.0,2025-08-15,2025-10-15,Develop better breaking ball movement,Coach Santos
+825379,G006,Miss%,25.0,2025-08-01,2025-09-15,Increase whiff rate on secondary pitches,Coach Martinez
+835194,G007,Zone%,52.0,2025-08-10,2025-10-30,Command improvement focus,Coach Rodriguez
+830479,G008,SwStr%,10.5,2025-08-01,2025-09-30,Overall swing-and-miss development,Coach Santos
+821077,G009,Swing%,42.0,2025-08-15,2025-10-31,Pitch sequencing improvement,Coach Martinez
+823013,G010,Zone%,49.0,2025-08-01,2025-09-30,Left-handed command development,Coach Rodriguez

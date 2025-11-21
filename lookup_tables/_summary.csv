@@ -1,0 +1,6 @@
+PitchType,Hand,Bins,TotalPitches,AvgMiss%,File
+ChangeUp,LHP,5,40,14.6,ChangeUp_LHP_outcomes.csv
+Fastball,RHP,45,400,7.9,Fastball_RHP_outcomes.csv
+Fastball,LHP,7,42,12.4,Fastball_LHP_outcomes.csv
+Slider,RHP,2,12,34.3,Slider_RHP_outcomes.csv
+Curveball,RHP,1,5,0.0,Curveball_RHP_outcomes.csv
